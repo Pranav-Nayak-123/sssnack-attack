@@ -30,10 +30,10 @@ Core idea:
 ## Screenshots
 
 ### Main Screen
-![Main Screen](assets/screenshots/menu.png)
+![Main Screen](assets/screenshots/menu-v2.png)
 
 ### Game Over / Challenge Overlay
-![Game Over](assets/screenshots/gameover.png)
+![Game Over](assets/screenshots/gameover-v2.png)
 
 ## Controls
 
@@ -62,7 +62,9 @@ main.java
 assets/
   screenshots/
     menu.png
+    menu-v2.png
     gameover.png
+    gameover-v2.png
 ```
 
 ## License
