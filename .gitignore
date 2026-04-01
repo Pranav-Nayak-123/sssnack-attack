@@ -1,0 +1,13 @@
+# Java build artifacts
+*.class
+
+# Runtime data
+highscore.txt
+leaderboard.txt
+run_output.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
